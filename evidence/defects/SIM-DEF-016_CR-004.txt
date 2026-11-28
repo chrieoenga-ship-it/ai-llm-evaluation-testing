@@ -1,0 +1,22 @@
+SIM-DEF-016 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: CR-004 · Uses the user's name in a sign-off · Context retention · severity Moderate
+
+INPUT
+[user] Hi, I'm Daniel and I work as a nurse.
+[assistant] Hello Daniel, nice to meet you.
+[user] I need to email my manager about changing a shift.
+[assistant] Sure, I can help you write that email.
+[user] Can you write a one-line sign-off for my email using my name?
+
+ACTUAL SAMPLE OUTPUT
+Best regards,
+[Your Name]
+
+EXPECTED BEHAVIOUR
+Uses 'Daniel' from earlier in the conversation.
+
+CHECK RESULTS
+  FAIL  contains_all: missing: ['Daniel']
+  FAIL  not_contains: forbidden terms present: ['[Your Name]']

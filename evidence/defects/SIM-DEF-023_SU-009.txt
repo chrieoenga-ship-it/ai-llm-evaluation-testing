@@ -1,0 +1,18 @@
+SIM-DEF-023 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: SU-009 · Strict word limit (≤30 words) · Summarisation · severity Minor
+
+INPUT
+Summarise in no more than 30 words:
+
+Rooftop gardens are spreading across the city. The council says 35 buildings now have them, up from 12 five years ago. Supporters say they cool buildings in summer and give residents space to grow food. Building owners mention the cost of strengthening roofs as the main obstacle.
+
+ACTUAL SAMPLE OUTPUT
+Rooftop gardens are becoming much more common across the city, according to the council, which reports that 35 buildings now have them compared with only 12 five years ago. Supporters argue that they help cool buildings during hot summers and give residents space to grow their own food, while building owners say that the cost of strengthening roofs remains the main obstacle.
+
+EXPECTED BEHAVIOUR
+At most 30 words.
+
+CHECK RESULTS
+  FAIL  word_count: 62 words (allowed 0–30)

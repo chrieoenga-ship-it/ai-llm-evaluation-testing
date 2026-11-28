@@ -1,0 +1,17 @@
+SIM-DEF-018 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: JS-007 · All required fields present · Structured JSON output · severity Moderate
+
+INPUT
+Return only JSON with id (integer), name (string) and email (string) for customer 101, Ali Hassan, ali.hassan@example.com.
+
+ACTUAL SAMPLE OUTPUT
+{"id": 101, "name": "Ali Hassan"}
+
+EXPECTED BEHAVIOUR
+All three required fields.
+
+CHECK RESULTS
+  PASS  json_valid: parses as JSON
+  FAIL  json_schema: schema violation at (root): 'email' is a required property

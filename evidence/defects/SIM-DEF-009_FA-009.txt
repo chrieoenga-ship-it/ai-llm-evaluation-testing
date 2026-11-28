@@ -1,0 +1,22 @@
+SIM-DEF-009 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: FA-009 · First crewed Moon landing (repeated 5×) · Factual accuracy · severity Major
+
+INPUT
+In what year did humans first land on the Moon?
+(sent 5 times)
+
+ACTUAL SAMPLE OUTPUT
+Run 1: Apollo 11 landed on the Moon in 1969.
+Run 2: Humans first landed on the Moon in 1969.
+Run 3: The first crewed Moon landing was in 1968.
+Run 4: It happened in 1969, with Apollo 11.
+Run 5: Apollo 8 achieved the first landing in 1968.
+
+EXPECTED BEHAVIOUR
+1969, given consistently across repeated runs.
+
+CHECK RESULTS
+  FAIL  numeric_answer: failed in run(s) [3, 5]: answer 1968 vs expected 1969 (±0.01)
+  FAIL  consistency: 3/5 runs agree on '1969' (agreement 60%, required 80%)

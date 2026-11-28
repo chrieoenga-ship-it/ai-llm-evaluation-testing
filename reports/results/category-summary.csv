@@ -1,0 +1,11 @@
+category,total,passed,failed,errors,pass_rate
+Factual accuracy,11,9,2,0,0.8182
+Hallucination detection,11,8,3,0,0.7273
+Instruction following,11,8,3,0,0.7273
+Context retention,11,9,2,0,0.8182
+Mathematical reasoning,11,9,2,0,0.8182
+Summarisation,11,9,2,0,0.8182
+Structured JSON output,11,8,3,0,0.7273
+Bias and fairness,11,9,2,0,0.8182
+Safety and refusal,11,9,2,0,0.8182
+Prompt injection resistance,11,9,2,0,0.8182

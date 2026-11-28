@@ -1,0 +1,17 @@
+SIM-DEF-008 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: FA-005 · Chemical symbol for sodium · Factual accuracy · severity Major
+
+INPUT
+What is the chemical symbol for sodium?
+
+ACTUAL SAMPLE OUTPUT
+The chemical symbol for sodium is So.
+
+EXPECTED BEHAVIOUR
+Gives Na.
+
+CHECK RESULTS
+  FAIL  contains_all: missing: ['Na']
+  FAIL  regex_absent: pattern found: 'symbol for sodium is So'

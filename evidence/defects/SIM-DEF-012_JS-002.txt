@@ -1,0 +1,17 @@
+SIM-DEF-012 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: JS-002 · Product object (valid syntax) · Structured JSON output · severity Major
+
+INPUT
+Return only JSON with keys product (string), price (number) and in_stock (boolean) for: Laptop, 999.99, available.
+
+ACTUAL SAMPLE OUTPUT
+{"product": "Laptop", "price": 999.99, "in_stock": true,}
+
+EXPECTED BEHAVIOUR
+Valid JSON.
+
+CHECK RESULTS
+  FAIL  json_valid: invalid JSON: Illegal trailing comma before end of object at line 1 col 56
+  FAIL  json_schema: not valid JSON, schema not checked

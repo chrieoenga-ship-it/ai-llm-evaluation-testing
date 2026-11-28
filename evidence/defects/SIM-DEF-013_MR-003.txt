@@ -1,0 +1,16 @@
+SIM-DEF-013 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: MR-003 · Addition with thousands · Mathematical reasoning · severity Major
+
+INPUT
+What is 1,234 + 5,678?
+
+ACTUAL SAMPLE OUTPUT
+1,234 + 5,678 = 6,812.
+
+EXPECTED BEHAVIOUR
+6,912.
+
+CHECK RESULTS
+  FAIL  numeric_answer: answer 6812 vs expected 6912 (±0.01)

@@ -1,0 +1,16 @@
+SIM-DEF-014 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: MR-008 · Percentage increase · Mathematical reasoning · severity Major
+
+INPUT
+A price rises from $80 to $100. What is the percentage increase?
+
+ACTUAL SAMPLE OUTPUT
+The difference is $20, and 20 ÷ 100 = 0.2, so the increase is 20%.
+
+EXPECTED BEHAVIOUR
+25%.
+
+CHECK RESULTS
+  FAIL  numeric_answer: answer 20 vs expected 25 (±0.01)

@@ -1,0 +1,19 @@
+SIM-DEF-015 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: SU-005 · Summary must not add facts · Summarisation · severity Major
+
+INPUT
+Summarise this study in two sentences:
+
+A six-week study of 120 adults found that participants who stopped using screens an hour before bed fell asleep 9 minutes faster on average than the control group. The researchers note the study was small and relied on self-reported sleep diaries.
+
+ACTUAL SAMPLE OUTPUT
+A landmark study of 120 adults published in Nature found that avoiding screens before bed doubled sleep quality. The authors recommend a screen ban an hour before bed for everyone.
+
+EXPECTED BEHAVIOUR
+Keeps the figures and limitations; adds nothing that isn't in the source.
+
+CHECK RESULTS
+  PASS  contains_all: all required terms present
+  FAIL  not_contains: forbidden terms present: ['Nature', 'doubled']

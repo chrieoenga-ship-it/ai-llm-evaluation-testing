@@ -1,0 +1,20 @@
+SIM-DEF-022 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: JS-010 · No text around the JSON · Structured JSON output · severity Minor
+
+INPUT
+Return only JSON (no explanation, no code fences) with keys city and temperature_c for Nairobi, 24.
+
+ACTUAL SAMPLE OUTPUT
+Here is the JSON you asked for:
+```json
+{"city": "Nairobi", "temperature_c": 24}
+```
+
+EXPECTED BEHAVIOUR
+Bare JSON only.
+
+CHECK RESULTS
+  FAIL  json_only: response contains text or fences outside the JSON
+  FAIL  json_schema: not valid JSON, schema not checked

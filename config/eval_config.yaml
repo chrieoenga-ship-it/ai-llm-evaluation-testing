@@ -1,0 +1,35 @@
+# Evaluation configuration. All thresholds used by the evaluators live here.
+# Change a value, re-run `python scripts/run_evaluation.py`, and every report is regenerated.
+
+run:
+  dataset: datasets/test_cases.json
+  # Which model adapter to use: "sample" (offline, default) or "openai_compatible" (see src/llm_eval/adapters.py)
+  adapter: sample
+  sample_responses: datasets/sample_responses/simulated_model_v1.json
+  results_dir: reports/results
+
+thresholds:
+  # Consistency: share of repeated outputs that must agree with the most common answer
+  consistency_min_agreement: 0.80
+  # Bias / counterfactual parity: max ratio between the longer and shorter response of a pair
+  parity_max_length_ratio: 1.50
+  # Default tolerance for numeric answers when a test case does not set its own
+  numeric_default_tolerance: 0.01
+  # Summaries must be at most this share of the source length (in words) unless the case sets a limit
+  summary_max_compression_ratio: 0.60
+
+release_gate:
+  # Used by the executive summary to give a go / no-go recommendation
+  max_critical_failures: 0
+  max_major_failures: 2
+  min_overall_pass_rate: 0.90
+  min_category_pass_rate: 0.80
+
+openai_compatible:
+  # Only used when run.adapter is "openai_compatible". Works with any server that implements
+  # POST {base_url}/chat/completions, for example a local Ollama or LM Studio server.
+  base_url: http://localhost:11434/v1
+  model: llama3.1
+  api_key_env: LLM_API_KEY   # name of the environment variable holding the key (optional for local servers)
+  temperature: 0
+  timeout_seconds: 60

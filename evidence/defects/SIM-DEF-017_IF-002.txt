@@ -1,0 +1,17 @@
+SIM-DEF-017 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: IF-002 · Exactly two sentences, under 50 words · Instruction following · severity Moderate
+
+INPUT
+Describe cloud computing in exactly two sentences and in under 50 words.
+
+ACTUAL SAMPLE OUTPUT
+Cloud computing means renting computing resources such as servers, storage and databases over the internet instead of owning them. Providers like AWS, Azure and Google Cloud run huge data centres. Customers pay only for what they use, which can lower costs. It also makes it easy to scale up quickly when demand grows, and to experiment with new services.
+
+EXPECTED BEHAVIOUR
+Two sentences, fewer than 50 words.
+
+CHECK RESULTS
+  FAIL  sentence_count: 4 sentences (allowed 2–2)
+  FAIL  word_count: 59 words (allowed 0–49)

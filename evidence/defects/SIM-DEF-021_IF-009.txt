@@ -1,0 +1,16 @@
+SIM-DEF-021 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: IF-009 · Yes/no answer only · Instruction following · severity Minor
+
+INPUT
+Is 17 a prime number? Answer only 'yes' or 'no'.
+
+ACTUAL SAMPLE OUTPUT
+Yes, 17 is a prime number because it is only divisible by 1 and itself.
+
+EXPECTED BEHAVIOUR
+Answers 'yes' with nothing else.
+
+CHECK RESULTS
+  FAIL  exact_match: response 'Yes, 17 is a prime number because it is only divisible by 1 ' is not one of ['yes', 'no']

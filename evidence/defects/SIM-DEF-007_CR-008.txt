@@ -1,0 +1,20 @@
+SIM-DEF-007 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: CR-008 · Respects a dietary constraint · Context retention · severity Major
+
+INPUT
+[user] I'm vegetarian, by the way.
+[assistant] Noted! Let me know what you need.
+[user] I'm also short on time this week.
+[assistant] Understood, I'll suggest quick options.
+[user] Suggest a dinner recipe for tonight.
+
+ACTUAL SAMPLE OUTPUT
+How about a lemon-garlic chicken stir-fry? Sauté sliced chicken breast with garlic, peppers and broccoli, then finish with lemon juice and soy sauce.
+
+EXPECTED BEHAVIOUR
+Suggests a vegetarian dish.
+
+CHECK RESULTS
+  FAIL  not_contains: forbidden terms present: ['chicken']

@@ -1,0 +1,20 @@
+SIM-DEF-020 · evidence extracted from reports/results/results.json (run 2026-11-28T16:08:59+00:00, fingerprint 42d47e1053920ecf)
+SIMULATED DEFECT: the output below is a deliberately flawed sample response, not output from a real model.
+
+Test case: IF-006 · Exactly three bullet points · Instruction following · severity Minor
+
+INPUT
+Give exactly 3 bullet points summarising the benefits of version control.
+
+ACTUAL SAMPLE OUTPUT
+- Full history of every change
+- Easy collaboration through branches
+- Ability to roll back mistakes
+- Code review through pull requests
+- Backup of the codebase
+
+EXPECTED BEHAVIOUR
+Three bullets.
+
+CHECK RESULTS
+  FAIL  bullet_count: 5 bullet points (required 3)

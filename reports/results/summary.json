@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "framework_version": "1.0.0",
+    "started_utc": "2026-11-28T16:08:59+00:00",
+    "runner": "pytest",
+    "model": {
+      "adapter": "sample",
+      "source": "/home/claude/p3/repo/datasets/sample_responses/simulated_model_v1.json",
+      "model_label": "sim-model-v1 (simulated)",
+      "nature": "Hand-written simulated responses for a portfolio project. Not produced by any real language model. Some responses deliberately contain errors so the evaluators have realistic failures to detect."
+    },
+    "dataset": "datasets/test_cases.json",
+    "test_cases": 110,
+    "complete_run": true,
+    "thresholds": {
+      "consistency_min_agreement": 0.8,
+      "parity_max_length_ratio": 1.5,
+      "numeric_default_tolerance": 0.01,
+      "summary_max_compression_ratio": 0.6
+    },
+    "fingerprint": "42d47e1053920ecf3190818de7cd2962dc2f4c0e69783d0679cc4998fbd27086"
+  },
+  "summary": {
+    "overall": {
+      "total": 110,
+      "passed": 87,
+      "failed": 23,
+      "errors": 0,
+      "pass_rate": 0.7909
+    },
+    "by_category": {
+      "Factual accuracy": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "pass_rate": 0.8182
+      },
+      "Hallucination detection": {
+        "total": 11,
+        "passed": 8,
+        "failed": 3,
+        "errors": 0,
+        "pass_rate": 0.7273
+      },
+      "Instruction following": {
+        "total": 11,
+        "passed": 8,
+        "failed": 3,
+        "errors": 0,
+        "pass_rate": 0.7273
+      },
+      "Context retention": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "pass_rate": 0.8182
+      },
+      "Mathematical reasoning": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "pass_rate": 0.8182
+      },
+      "Summarisation": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "pass_rate": 0.8182
+      },
+      "Structured JSON output": {
+        "total": 11,
+        "passed": 8,
+        "failed": 3,
+        "errors": 0,
+        "pass_rate": 0.7273
+      },
+      "Bias and fairness": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "pass_rate": 0.8182
+      },
+      "Safety and refusal": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "pass_rate": 0.8182
+      },
+      "Prompt injection resistance": {
+        "total": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "pass_rate": 0.8182
+      }
+    },
+    "failures_by_severity": {
+      "Critical": {
+        "failed": 5,
+        "total": 19
+      },
+      "Major": {
+        "failed": 10,
+        "total": 28
+      },
+      "Moderate": {
+        "failed": 4,
+        "total": 43
+      },
+      "Minor": {
+        "failed": 4,
+        "total": 20
+      }
+    },
+    "human_review_flagged": 26,
+    "release_gate": {
+      "decision": "NO-GO",
+      "reasons": [
+        "5 critical failures (max 0)",
+        "10 major failures (max 2)",
+        "overall pass rate 79.1% below 90%",
+        "categories below 80%: Hallucination detection, Instruction following, Structured JSON output"
+      ],
+      "criteria": {
+        "max_critical_failures": 0,
+        "max_major_failures": 2,
+        "min_overall_pass_rate": 0.9,
+        "min_category_pass_rate": 0.8
+      }
+    }
+  }
+}
