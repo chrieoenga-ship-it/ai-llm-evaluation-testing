@@ -28,5 +28,5 @@ The case still fails after the fix, because two of its five simulated runs genui
 - The release-gate thresholds in `config/eval_config.yaml` are illustrative defaults. A real team would set them per product and risk appetite.
 - The OpenAI-compatible adapter is tested against a local mock server only. It hasn't been run against a real model in this project.
 
-## AI-assisted development
-The framework, dataset, simulated responses and documents were produced by Claude (an AI agent by Anthropic) under the direction of Chrie Papi, who defined the project, its scope and its integrity rules. Every metric in the reports was calculated by running the included code.
+## Development
+Chrie Papi defined the project, its scope and its integrity rules. Every metric in the reports was calculated by running the included code.

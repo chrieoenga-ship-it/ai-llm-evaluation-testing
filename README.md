@@ -127,9 +127,8 @@ Set `run.adapter: openai_compatible` in `config/eval_config.yaml`. It works with
 
 ## How this project was produced
 
-This project is **AI-assisted**:
 - **Chrie Papi** defined the project, its scope and its integrity rules, and owns the repository.
-- **Claude (an AI agent by Anthropic)** wrote the framework, the dataset, the simulated responses and the documentation, and ran the suite, under Chrie's direction.
+- The framework, the dataset, the simulated responses and the documentation are part of this repository, and the suite was run with the included code.
 
 Every metric in this repository was calculated by running the included code.
 

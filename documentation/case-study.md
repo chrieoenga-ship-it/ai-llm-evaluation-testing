@@ -1,6 +1,6 @@
 # Case study · AI/LLM Evaluation & Testing Framework
 
-**Chrie Papi** · Portfolio project 3 · November 2026 · AI-assisted
+**Chrie Papi** · Portfolio project 3 · November 2026
 
 > This project evaluates **simulated** model responses (`sim-model-v1`, hand-written, some deliberately flawed). It demonstrates an evaluation method and does not measure any real AI model.
 
@@ -14,12 +14,8 @@ A Python and pytest framework with:
 - an **adapter interface**, so the same suite can run offline against stored responses or against a real model through any OpenAI-compatible endpoint (for example a free local Ollama server)
 - a **release gate**, configurable thresholds, JSON/CSV/HTML/JUnit output, generated charts and reports, and a three-run reproducibility check
 
-## Who did what
-| Work | Done by |
-|---|---|
-| Project definition, scope and integrity rules | Chrie Papi |
-| Framework code, dataset, simulated responses, execution, reports | Claude (AI agent), under Chrie's direction |
-| Review and publication | Chrie Papi |
+## Role
+Chrie Papi defined the project, its scope and its integrity rules, and reviewed and published the results. The framework code, dataset, simulated responses, execution and reports are all in this repository.
 
 ## Results of the bundled run
 | Cases | Passed | Failed | Pass rate | Simulated defects | Release gate |

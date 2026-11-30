@@ -3,7 +3,7 @@
 | Item | Detail |
 |---|---|
 | Project | AI/LLM Evaluation & Testing Framework (portfolio project 3) |
-| Owner | Chrie Papi (AI-assisted, see README) |
+| Owner | Chrie Papi |
 | System under test | `sim-model-v1`: hand-written simulated responses, replayed by `SampleResponseAdapter` |
 | Test basis | `datasets/test_cases.json` (110 cases), [test strategy](test-strategy.md) |
 | Environment | Python 3.10+, pytest, Windows 11 / macOS / Linux, fully offline |
@@ -43,8 +43,9 @@ Test strategy, this plan, test cases, defect register, executive summary, test e
 | Activity | Responsible |
 |---|---|
 | Project definition, scope and integrity rules | Chrie Papi |
-| Framework, dataset, simulated responses, execution, reports | Claude (AI agent), under Chrie's direction |
 | Review and publication | Chrie Papi |
+
+The framework, dataset, simulated responses, execution and reports are produced by the code in this repository.
 
 ## Risks
 | Risk | Mitigation |

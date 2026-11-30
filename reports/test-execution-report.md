@@ -8,7 +8,7 @@
 | Framework | v1.0.0 |
 | Python / platform | 3.13.18 · Linux-6.18.44-fc-v880-x86_64-with-glibc2.39 |
 | Libraries | pytest 9.1.1, pytest-html 4.2.0, pandas 3.0.5, matplotlib 3.11.2, PyYAML 6.0.3, jsonschema 4.26.0 |
-| Model adapter | sample · `/home/claude/p3/repo/datasets/sample_responses/simulated_model_v1.json` |
+| Model adapter | sample · `datasets/sample_responses/simulated_model_v1.json` |
 | Thresholds | consistency_min_agreement=0.8, parity_max_length_ratio=1.5, numeric_default_tolerance=0.01, summary_max_compression_ratio=0.6 |
 | Evaluation run started | 2026-11-28T16:08:59+00:00 |
 

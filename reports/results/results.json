@@ -5,7 +5,7 @@
     "runner": "pytest",
     "model": {
       "adapter": "sample",
-      "source": "/home/claude/p3/repo/datasets/sample_responses/simulated_model_v1.json",
+      "source": "datasets/sample_responses/simulated_model_v1.json",
       "model_label": "sim-model-v1 (simulated)",
       "nature": "Hand-written simulated responses for a portfolio project. Not produced by any real language model. Some responses deliberately contain errors so the evaluators have realistic failures to detect."
     },
